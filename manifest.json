@@ -1,0 +1,32 @@
+{
+  "name": "양천구 생활정보",
+  "short_name": "양천 생활정보",
+  "description": "양천구 병의원·약국·마트·운동부터 서서울호수공원·파리공원·안양천 나들이·축제·공연, 5호선·9호선·공항버스·시내버스 노선까지 한 장에.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f6f2",
+  "theme_color": "#1f6b52",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

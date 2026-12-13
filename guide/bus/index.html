@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양천구 버스노선표 — 시내버스 88개 노선 · 노선 경유 정류장 1,559곳 · 시외·고속·공항버스 | 양천구 생활정보</title>
+<meta name="description" content="양천구 시내버스 88개 노선의 기점·종점과 노선이 지나는 정류장 1,559곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 터미널·역에서 출발하는 시외·고속·공항 노선 6개의 행선지·요금·출발 시각도 함께 실었습니다. ">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/seoul-yangcheon/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="양천구 버스노선표 — 시내버스 88개 노선 · 노선 경유 정류장 1,559곳 · 시외·고속·공항버스 | 양천구 생활정보">
+<meta property="og:description" content="양천구 시내버스 88개 노선의 기점·종점과 노선이 지나는 정류장 1,559곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 터미널·역에서 출발하는 시외·고속·공항 노선 6개의 행선지·요금·출발 시각도 함께 실었습니다. ">
+<meta property="og:url" content="https://seosan-info.github.io/seoul-yangcheon/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "양천구 생활정보", "item": "https://seosan-info.github.io/seoul-yangcheon/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/seoul-yangcheon/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/seoul-yangcheon/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 양천구 생활정보 열기</a>
+<p class="site">양천구 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>양천구 버스노선표 — 시내버스 88개 노선 · 노선 경유 정류장 1,559곳 · 시외·고속·공항버스</h1>
+<p class="lead">양천구 시내버스 88개 노선의 기점·종점과 노선이 지나는 정류장 1,559곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 터미널·역에서 출발하는 시외·고속·공항 노선 6개의 행선지·요금·출발 시각도 함께 실었습니다. </p>
+<p class="stamp">자료 기준 2026-12-13 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>터미널 안내</h2>
+<p class="desc">인천공항 공항버스 6018 · 6003 · 6014 — 목동 오목교역·목동역 · 신월동 서서울호수공원 — 서울 양천구 · 2026. 12. 13.</p>
+<h2>터미널·예매처 안내</h2>
+<p class="note">출발 시각과 예매는 버스타고·티머니GO 등 공식 예매처에서 확인하세요.</p>
+<p class="note">시외버스는 버스타고·티머니GO, 고속버스는 코버스에서 좌석과 출발 시각을 확인하고 예매합니다.</p><p class="links"><a href="https://www.bustago.or.kr/newweb/kr/ticket/ticket.do" target="_blank" rel="nofollow noopener">버스타고(시외 예매)</a><a href="https://www.tmoneygo.com/" target="_blank" rel="nofollow noopener">티머니GO</a><a href="https://www.kobus.co.kr/mrs/rotinf.do" target="_blank" rel="nofollow noopener">코버스(고속 예매)</a></p>
+<h2>시외·고속·공항 노선 시간표</h2>
+<p class="note">터미널(역)에서 출발하는 노선별 시각입니다.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>행선지</th><th>구분</th><th>요금</th><th>소요</th><th>출발 시각</th><th>횟수</th><th>비고</th></tr></thead><tbody>
+<tr><td class="cell">신도림역 → 인천공항 (6018)</td><td class="cell">공항</td><td class="cell">노선 요금·정류장 도착 시각은 버스타고에서 확인</td><td class="cell">목동에서 약 50분 ~ 1시간</td><td class="cell">-</td><td class="cell">-</td><td class="cell">서울시 버스정보시스템 노선 자료 기준 기점 신도림역 출발 첫차 04:20 · 막차 19:30입니다. 목동 정류장 도착 시각은 기점 출발보다 늦으므로 카카오맵이나 버스타고에서 정류장별 시각을 확인하세요. 예약 없이 교통카드로 탑니다.</td></tr>
+<tr><td class="cell">인천공항 → 대림역 (6003)</td><td class="cell">공항</td><td class="cell">노선 요금은 버스타고에서 확인</td><td class="cell">목동역에서 약 40분 ~ 1시간</td><td class="cell">-</td><td class="cell">-</td><td class="cell">인천공항에서 출발해 목동역을 거쳐 대림역으로 가는 노선입니다. 기점 인천공항 출발 첫차 04:20 · 막차 23:10이고, 목동역 도착 시각은 공항 출발 뒤 약 1시간입니다.</td></tr>
+<tr><td class="cell">광명종합터미널 → 인천공항 (6014)</td><td class="cell">공항</td><td class="cell">노선 요금은 버스타고에서 확인</td><td class="cell">서서울호수공원에서 약 40분 ~ 1시간</td><td class="cell">-</td><td class="cell">-</td><td class="cell">신월동 서서울호수공원 앞에서 인천공항으로 가는 공항버스가 섭니다. 기점 광명종합터미널 출발 첫차 04:25 · 막차 20:00입니다.</td></tr>
+<tr><td class="cell">김포공항 — 5호선·9호선</td><td class="cell">공항</td><td class="cell">교통카드 운임</td><td class="cell">5호선 목동역에서 환승 없이</td><td class="cell">-</td><td class="cell">-</td><td class="cell">김포공항 국내선·국제선은 5호선과 9호선으로 갑니다. 인천공항은 김포공항역에서 공항철도로 갈아타거나, 목동에서 6018 공항버스를 타면 한 번에 갑니다. 첫차·막차는 서울교통공사 안내를 확인하세요.</td></tr>
+<tr><td class="cell">KTX — 양천구에는 KTX 역이 없습니다</td><td class="cell">고속</td><td class="cell">노선별 상이</td><td class="cell">영등포역까지 5호선·1호선</td><td class="cell">-</td><td class="cell">-</td><td class="cell">목동에서 영등포역은 5호선 양평역에서 1호선으로 갈아타거나 버스로 15분 거리입니다. 서울역은 5호선·9호선으로 갑니다. 출발 시각과 좌석은 코레일 예매에서 가는 날짜를 골라 확인하세요.</td></tr>
+<tr><td class="cell">시외버스 — 양천구에는 터미널이 없습니다</td><td class="cell">시외</td><td class="cell">-</td><td class="cell">-</td><td class="cell">-</td><td class="cell">-</td><td class="cell">신월동에서 부천 소풍터미널이 가장 가깝고, 그 밖에는 영등포와 김포공항에서 시외·고속버스를 탑니다. 노선과 시각은 버스타고에서 확인하세요.</td></tr>
+</tbody></table></div>
+<h2>시내버스 노선 목록</h2>
+<p class="note">노선 88개와 노선이 지나는 정류장 1,559곳입니다. 자료 기준 2026-12-13. 출처: 서울시 버스정보시스템(BIS) 공개자료 — T Data 서울교통빅데이터플랫폼 정류장·노선·노선정류장 마스터(2026-12-13 내려받음).</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>종류</th><th>기점</th><th>종점</th><th>정류장</th></tr></thead><tbody>
+<tr><td class="cell">571</td><td class="cell">간선</td><td class="cell">갈산초등학교정문</td><td class="cell">갈산초등학교정문</td><td class="cell">30</td></tr>
+<tr><td class="cell">601</td><td class="cell">간선</td><td class="cell">등촌역.강서보건소</td><td class="cell">염창역.서울도시가스</td><td class="cell">2</td></tr>
+<tr><td class="cell">602</td><td class="cell">간선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">41</td></tr>
+<tr><td class="cell">603</td><td class="cell">간선</td><td class="cell">신월동우성상가</td><td class="cell">신월동우성상가</td><td class="cell">42</td></tr>
+<tr><td class="cell">604</td><td class="cell">간선</td><td class="cell">등촌역.강서보건소</td><td class="cell">신월동기점</td><td class="cell">4</td></tr>
+<tr><td class="cell">605</td><td class="cell">간선</td><td class="cell">등촌역.강서보건소</td><td class="cell">염창역.서울도시가스</td><td class="cell">2</td></tr>
+<tr><td class="cell">606</td><td class="cell">간선</td><td class="cell">양원초교.광영여고</td><td class="cell">광영고.신동아파밀리에아파트</td><td class="cell">8</td></tr>
+<tr><td class="cell">640</td><td class="cell">간선</td><td class="cell">신월동우성상가</td><td class="cell">신월동우성상가</td><td class="cell">24</td></tr>
+<tr><td class="cell">643</td><td class="cell">간선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">6</td></tr>
+<tr><td class="cell">650</td><td class="cell">간선</td><td class="cell">신월5동주민센터.신월중학교</td><td class="cell">신월중학교입구</td><td class="cell">20</td></tr>
+<tr><td class="cell">651</td><td class="cell">간선</td><td class="cell">신월중학교입구</td><td class="cell">신월중학교입구</td><td class="cell">20</td></tr>
+<tr><td class="cell">652</td><td class="cell">간선</td><td class="cell">신화중학교</td><td class="cell">신월동기점</td><td class="cell">23</td></tr>
+<tr><td class="cell">653</td><td class="cell">간선</td><td class="cell">신월5동주민센터.신월중학교</td><td class="cell">신월중학교입구</td><td class="cell">19</td></tr>
+<tr><td class="cell">654</td><td class="cell">간선</td><td class="cell">목동역.홍익병원</td><td class="cell">등촌역6번출구.목동깨비시장</td><td class="cell">15</td></tr>
+<tr><td class="cell">661</td><td class="cell">간선</td><td class="cell">양원초교.광영여고</td><td class="cell">광영고.신동아파밀리에아파트</td><td class="cell">8</td></tr>
+<tr><td class="cell">662</td><td class="cell">간선</td><td class="cell">신월중학교입구</td><td class="cell">신월중학교입구</td><td class="cell">41</td></tr>
+<tr><td class="cell">673</td><td class="cell">간선</td><td class="cell">양원초교.광영여고</td><td class="cell">광영고.신동아파밀리에아파트</td><td class="cell">6</td></tr>
+<tr><td class="cell">674</td><td class="cell">간선</td><td class="cell">금호어울림.대원칸타빌아파트</td><td class="cell">신월동기점</td><td class="cell">26</td></tr>
+<tr><td class="cell">23부천</td><td class="cell">경기</td><td class="cell">신월청소년문화센터</td><td class="cell">신원중학교</td><td class="cell">12</td></tr>
+<tr><td class="cell">5012</td><td class="cell">지선</td><td class="cell">신정학마을아파트</td><td class="cell">서부트럭터미널.신정현대아파트</td><td class="cell">36</td></tr>
+<tr><td class="cell">5616</td><td class="cell">지선</td><td class="cell">오목교역.동신한방병원</td><td class="cell">염창역.서울도시가스</td><td class="cell">13</td></tr>
+<tr><td class="cell">5630</td><td class="cell">지선</td><td class="cell">갈산초등학교정문</td><td class="cell">갈산초등학교정문</td><td class="cell">17</td></tr>
+<tr><td class="cell">5712</td><td class="cell">지선</td><td class="cell">목동아파트11단지(1117동)</td><td class="cell">계남공원삼거리.계남초교입구</td><td class="cell">16</td></tr>
+<tr><td class="cell">59부천</td><td class="cell">경기</td><td class="cell">신월청소년문화센터</td><td class="cell">신원중학교</td><td class="cell">8</td></tr>
+<tr><td class="cell">6003</td><td class="cell">공항</td><td class="cell">목동역</td><td class="cell">강서구의회</td><td class="cell">7</td></tr>
+<tr><td class="cell">6014</td><td class="cell">공항</td><td class="cell">서부트럭터미널</td><td class="cell">서부트럭터미널.신정현대아파트</td><td class="cell">10</td></tr>
+<tr><td class="cell">6018</td><td class="cell">공항</td><td class="cell">신정교입구</td><td class="cell">신정교입구</td><td class="cell">18</td></tr>
+<tr><td class="cell">60김포</td><td class="cell">경기</td><td class="cell">등촌역.강서보건소</td><td class="cell">염창역.서울도시가스</td><td class="cell">2</td></tr>
+<tr><td class="cell">6211</td><td class="cell">지선</td><td class="cell">신월동우성상가</td><td class="cell">신월동우성상가</td><td class="cell">24</td></tr>
+<tr><td class="cell">6411</td><td class="cell">지선</td><td class="cell">정랑고개.양천벤처타운</td><td class="cell">정랑고개.양천벤처타운</td><td class="cell">16</td></tr>
+<tr><td class="cell">6511</td><td class="cell">지선</td><td class="cell">정랑고개.양천벤처타운</td><td class="cell">정랑고개.양천벤처타운</td><td class="cell">8</td></tr>
+<tr><td class="cell">6514</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">26</td></tr>
+<tr><td class="cell">6515</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">10</td></tr>
+<tr><td class="cell">6516</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">22</td></tr>
+<tr><td class="cell">6613</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">12</td></tr>
+<tr><td class="cell">6614</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">53</td></tr>
+<tr><td class="cell">6615</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">4</td></tr>
+<tr><td class="cell">6617</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">56</td></tr>
+<tr><td class="cell">6620</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">54</td></tr>
+<tr><td class="cell">6623</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">37</td></tr>
+<tr><td class="cell">6624</td><td class="cell">지선</td><td class="cell">서울과학수사연구소.고강동종점</td><td class="cell">서울과학수사연구소.고강동종점</td><td class="cell">70</td></tr>
+<tr><td class="cell">6625</td><td class="cell">지선</td><td class="cell">오목교역.동신한방병원</td><td class="cell">현대아파트정문</td><td class="cell">52</td></tr>
+<tr><td class="cell">6627</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">36</td></tr>
+<tr><td class="cell">6628</td><td class="cell">지선</td><td class="cell">신월중학교입구</td><td class="cell">신월중학교입구</td><td class="cell">16</td></tr>
+<tr><td class="cell">6629</td><td class="cell">지선</td><td class="cell">목동역.홍익병원</td><td class="cell">등촌역6번출구.목동깨비시장</td><td class="cell">15</td></tr>
+<tr><td class="cell">6630</td><td class="cell">지선</td><td class="cell">목동역.홍익병원</td><td class="cell">홍익병원목동관</td><td class="cell">9</td></tr>
+<tr><td class="cell">6632</td><td class="cell">지선</td><td class="cell">등촌역.강서보건소</td><td class="cell">염창역.서울도시가스</td><td class="cell">2</td></tr>
+<tr><td class="cell">6633</td><td class="cell">지선</td><td class="cell">목동역.홍익병원</td><td class="cell">등촌역6번출구.목동깨비시장</td><td class="cell">18</td></tr>
+<tr><td class="cell">6637</td><td class="cell">지선</td><td class="cell">경인초교.목동아파트5.6단지사잇길</td><td class="cell">양정고등학교</td><td class="cell">15</td></tr>
+<tr><td class="cell">6638</td><td class="cell">지선</td><td class="cell">봉영여중.목동고입구</td><td class="cell">봉영여중.목동고입구</td><td class="cell">20</td></tr>
+<tr><td class="cell">6648</td><td class="cell">지선</td><td class="cell">가로공원공영주차장</td><td class="cell">가로공원공영주차장.신영시장</td><td class="cell">30</td></tr>
+<tr><td class="cell">6657</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">20</td></tr>
+<tr><td class="cell">6714</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">31</td></tr>
+<tr><td class="cell">6715</td><td class="cell">지선</td><td class="cell">신월동우성상가</td><td class="cell">신월동우성상가</td><td class="cell">27</td></tr>
+<tr><td class="cell">6716</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">32</td></tr>
+<tr><td class="cell">70부천</td><td class="cell">경기</td><td class="cell">신월청소년문화센터</td><td class="cell">신원중학교</td><td class="cell">14</td></tr>
+<tr><td class="cell">77부천</td><td class="cell">경기</td><td class="cell">신월청소년문화센터</td><td class="cell">신원중학교</td><td class="cell">12</td></tr>
+<tr><td class="cell">98부천</td><td class="cell">경기</td><td class="cell">양천어르신요양센터</td><td class="cell">신정이펜하우스1단지아파트</td><td class="cell">30</td></tr>
+<tr><td class="cell">강서06</td><td class="cell">마을</td><td class="cell">거산아파트</td><td class="cell">거산아파트</td><td class="cell">4</td></tr>
+<tr><td class="cell">구로01</td><td class="cell">마을</td><td class="cell">학마을2단지아파트</td><td class="cell">학마을2단지아파트</td><td class="cell">2</td></tr>
+<tr><td class="cell">양천01</td><td class="cell">마을</td><td class="cell">강서보건소.9호선등촌역</td><td class="cell">강서보건소.9호선등촌역</td><td class="cell">32</td></tr>
+<tr><td class="cell">양천02</td><td class="cell">마을</td><td class="cell">강서보건소.9호선등촌역</td><td class="cell">강서보건소.9호선등촌역</td><td class="cell">38</td></tr>
+<tr><td class="cell">양천03</td><td class="cell">마을</td><td class="cell">신정이펜하우스1단지</td><td class="cell">신정이펜하우스1단지.새금성교회</td><td class="cell">56</td></tr>
+<tr><td class="cell">양천04</td><td class="cell">마을</td><td class="cell">목동14단지C상가앞</td><td class="cell">신정교입구</td><td class="cell">24</td></tr>
+<tr><td class="cell">200광명</td><td class="cell">경기</td><td class="cell">갈산초등학교정문</td><td class="cell">갈산초등학교정문</td><td class="cell">6</td></tr>
+<tr><td class="cell">388김포</td><td class="cell">경기</td><td class="cell">신월중학교입구</td><td class="cell">신월중학교입구</td><td class="cell">20</td></tr>
+<tr><td class="cell">6640A</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">16</td></tr>
+<tr><td class="cell">6640B</td><td class="cell">지선</td><td class="cell">양천공영차고지</td><td class="cell">양천공영차고지</td><td class="cell">15</td></tr>
+<tr><td class="cell">700부천</td><td class="cell">경기</td><td class="cell">신정숲속마을아파트</td><td class="cell">신정숲속마을아파트.댓골마을입구</td><td class="cell">35</td></tr>
+<tr><td class="cell">1000인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">1200인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">1300인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">1301인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">1302인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">1400인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">1500인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">1601인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">59-1부천</td><td class="cell">경기</td><td class="cell">양원초교.광영여고</td><td class="cell">광영고.신동아파밀리에아파트</td><td class="cell">6</td></tr>
+<tr><td class="cell">60-1부천</td><td class="cell">경기</td><td class="cell">신월청소년문화센터</td><td class="cell">신원중학교</td><td class="cell">12</td></tr>
+<tr><td class="cell">60-3김포</td><td class="cell">경기</td><td class="cell">등촌역.강서보건소</td><td class="cell">염창역.서울도시가스</td><td class="cell">2</td></tr>
+<tr><td class="cell">70-2부천</td><td class="cell">경기</td><td class="cell">양원초교.광영여고</td><td class="cell">광영고.신동아파밀리에아파트</td><td class="cell">8</td></tr>
+<tr><td class="cell">70-3부천</td><td class="cell">경기</td><td class="cell">양원초교.광영여고</td><td class="cell">광영고.신동아파밀리에아파트</td><td class="cell">8</td></tr>
+<tr><td class="cell">7602고양</td><td class="cell">경기</td><td class="cell">등촌역.강서보건소</td><td class="cell">염창역.서울도시가스</td><td class="cell">2</td></tr>
+<tr><td class="cell">8000김포</td><td class="cell">경기</td><td class="cell">등촌역.강서보건소</td><td class="cell">염창역.서울도시가스</td><td class="cell">2</td></tr>
+<tr><td class="cell">G6002김포</td><td class="cell">경기</td><td class="cell">등촌역.강서보건소</td><td class="cell">염창역.서울도시가스</td><td class="cell">2</td></tr>
+<tr><td class="cell">M6458인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">M6628인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+<tr><td class="cell">M6724인천</td><td class="cell">인천</td><td class="cell">신월IC(미정차)</td><td class="cell">신월IC(미정차)</td><td class="cell">2</td></tr>
+</tbody></table></div>
+<h2>노선별 정류장</h2>
+<h3>노선별 정류장 순서</h3>
+<p class="nm" style="margin-top:12px">571번 <span class="meta">간선</span></p>
+<p class="desc"><b>갈산초등학교정문 → 갈산초등학교정문</b> (30개 정류장) — 갈산초등학교정문 · 목동13.14단지사거리 · 양천공원 · 목동중학교 · 길훈로즈빌아파트 · 목운초등학교.목운중학교 · 목동운동장남문.아이스링크 · 목동5단지C상가.목동운동장북문 · 파리공원 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 신목동역.서울지방식품의약품안전청 · 한국전파진흥협회 · 신목동역.서울지방식품의약품안전청 · 월촌중학교.목동1단지 · 목동2단지 · 목동3단지 · 목동4단지상가.목동종합운동장 · 목1동주민센터.양천소방서 · 목동7단지동문 · 미래탐구초중학원.종로학원 · 목동8단지.한전 · 양천구청.양천보건소 · 양천문화회관.양천일자리센터 · 목동10단지A상가 · 신정7동주민센터.목동12단지 · 양천구민체육센터.양천일자리센터 · 양천구청 · 목동13.14단지사거리 · 갈산초등학교정문</p>
+<p class="links"><a href="https://map.kakao.com/?q=571%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">601번 <span class="meta">간선</span></p>
+<p class="desc"><b>등촌역.강서보건소 → 염창역.서울도시가스</b> (2개 정류장) — 등촌역.강서보건소 · 염창역.서울도시가스</p>
+<p class="links"><a href="https://map.kakao.com/?q=601%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">602번 <span class="meta">간선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (41개 정류장) — 양천공영차고지 · 대일관광고.푸른마을3단지 · 푸른마을1단지아파트 · 양천중앙도서관.푸른마을2단지 · 강월초등학교.신월시영아파트 · 금실어린이공원 · 신월시영아파트중문 · 신월문화체육센터 · 한빛종합사회복지관 · 강서초등학교.신월4동주민센터 · 신월2동주민센터입구 · 양강중학교 · 신정역(은행정).신정4동주민센터 · 신서고등학교.영상고등학교입구 · 목동역8번출구.목동오거리 · 목동역3번출구.홍익병원 · 홍익병원목동관 · 목동사거리 · 영도중.강서고입구.기아양서대리점 · 목동시장.대일고교.배광교회 · 목동2차성원아파트 · 목3동주민센터.현대아이파크.실로암안과 · 등촌역6번출구.목동깨비시장 · 등촌역.강서보건소 · 염창역.서울도시가스 · 목동역.홍익병원 · 목동역.목동오거리 · 신서고교.영상고교입구 · 신정역(은행정).신정4동주민센터 · 양강중학교 · 신월2동주민센터입구.경창전통시장 · 강서초등학교.신월4동주민센터 · 한빛종합사회복지관 · 신월문화체육센터 · 신월시영아파트중문 · 금실어린이공원 · 강월초등학교.신월시영아파트 · 양천중앙도서관.푸른마을2단지 · 서남병원.이든채아파트 · 대일관광고.푸른마을3단지 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=602%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">603번 <span class="meta">간선</span></p>
+<p class="desc"><b>신월동우성상가 → 신월동우성상가</b> (42개 정류장) — 신월동우성상가 · 신월문화체육센터 · 신월시영아파트중문 · 금실어린이공원 · 신한은행신월동지점 · 신곡시장.금빛새마을금고 · 신월종합사회복지관.동방아파트 · 신정네거리.신정119안전센터 · 신정네거리역 · 서울경서농협 · 우리은행신정동지점 · 신정1동우체국 · 서울남부지방법원.서울남부지방검찰청 · 진명여고 · 목동역5번출구 · 목동7단지 · 목운초등학교.목운중학교 · 목동운동장남문.아이스링크 · 목동5단지C상가.목동운동장북문 · 파리공원 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 월촌중학교.목동1단지 · 목동2단지 · 목동3단지 · 목동4단지상가.목동종합운동장 · 목1동주민센터.양천소방서 · 목동7단지동문 · 목동7단지.종로학원 · 목동역7번출구.진명여고 · 서울남부지방법원.서울남부지방검찰청 · 신정1동우체국 · 우리은행신정동지점 · 서울경서농협 · 신정네거리역 · 신정네거리해누리분수광장 · 동방아파트 · 신곡시장.금빛새마을금고 · 신한은행신월동지점 · 금실어린이공원 · 신월시영아파트중문 · 신월동우성상가</p>
+<p class="links"><a href="https://map.kakao.com/?q=603%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">604번 <span class="meta">간선</span></p>
+<p class="desc"><b>등촌역.강서보건소 → 신월동기점</b> (4개 정류장) — 등촌역.강서보건소 · 염창역.서울도시가스 · 하나은행신월동지점 · 신월동기점</p>
+<p class="links"><a href="https://map.kakao.com/?q=604%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">605번 <span class="meta">간선</span></p>
+<p class="desc"><b>등촌역.강서보건소 → 염창역.서울도시가스</b> (2개 정류장) — 등촌역.강서보건소 · 염창역.서울도시가스</p>
+<p class="links"><a href="https://map.kakao.com/?q=605%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">606번 <span class="meta">간선</span></p>
+<p class="desc"><b>양원초교.광영여고 → 광영고.신동아파밀리에아파트</b> (8개 정류장) — 양원초교.광영여고 · 신월5동주민센터.신월중학교 · 신화중학교 · 등촌역.강서보건소 · 염창역.서울도시가스 · 신화중학교 · 신월5동주민센터.신월중학교 · 광영고.신동아파밀리에아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=606%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">640번 <span class="meta">간선</span></p>
+<p class="desc"><b>신월동우성상가 → 신월동우성상가</b> (24개 정류장) — 신월동우성상가 · 신월문화체육센터 · 한빛종합사회복지관 · 강서초등학교.신월4동주민센터 · 신월2동주민센터입구 · 양강중학교 · 신정역(은행정).신정4동주민센터 · 신서고등학교.영상고등학교입구 · 목동역8번출구.목동오거리 · 목동7단지 · 오목교역8번출구.대학빌딩 · 오목교역.동신한방병원 · 오목교역.동신한방병원 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역.목동오거리 · 신서고교.영상고교입구 · 신정역(은행정).신정4동주민센터 · 양강중학교 · 신월2동주민센터입구.경창전통시장 · 강서초등학교.신월4동주민센터 · 한빛종합사회복지관 · 신월문화체육센터 · 신월동우성상가</p>
+<p class="links"><a href="https://map.kakao.com/?q=640%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">643번 <span class="meta">간선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (6개 정류장) — 양천공영차고지 · 신정현대아파트 · 서부트럭터미널.신정현대아파트 · 신정학마을아파트 · 서부트럭터미널.신정현대아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=643%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">650번 <span class="meta">간선</span></p>
+<p class="desc"><b>신월5동주민센터.신월중학교 → 신월중학교입구</b> (20개 정류장) — 신월5동주민센터.신월중학교 · 신화중학교 · 목동역.홍익병원 · 목동7단지 · 오목교역8번출구.대학빌딩 · 오목교역.동신한방병원 · 오목교역.동신한방병원 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역3번출구.홍익병원 · 홍익병원목동관 · 목동사거리 · 영도중.강서고입구.기아양서대리점 · 목동시장.대일고교.배광교회 · 목동2차성원아파트 · 목3동주민센터.현대아이파크.실로암안과 · 등촌역6번출구.목동깨비시장 · 신화중학교 · 신월5동주민센터.신월중학교 · 신월중학교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=650%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">651번 <span class="meta">간선</span></p>
+<p class="desc"><b>신월중학교입구 → 신월중학교입구</b> (20개 정류장) — 신월중학교입구 · 서울금융고등학교 · 신월3동주민센터.신월3동우체국 · 양서중학교 · 서서울호수공원 · 서울과학수사연구소입구 · 경창빌딩 · 강신중학교 · 서부트럭터미널.신정동일하이빌아파트 · 서부트럭터미널.신정현대아파트 · 신정학마을아파트 · 서부트럭터미널.신정동일하이빌아파트 · 강신중학교 · 신월동남부주유소 · 서울과학수사연구소입구 · 서서울호수공원 · 신월1동주민센터.신월보건지소 · 서부여성발전센터 · 메디힐병원.서울금융고등학교 · 신월중학교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=651%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">652번 <span class="meta">간선</span></p>
+<p class="desc"><b>신화중학교 → 신월동기점</b> (23개 정류장) — 신화중학교 · 신월5동주민센터.신월중학교 · 서울금융고등학교 · 신월3동주민센터.신월3동우체국 · 양서중학교 · 서서울호수공원 · 서울과학수사연구소입구 · 경창빌딩 · 강신중학교 · 서부트럭터미널.신정동일하이빌아파트 · 서부트럭터미널.신정현대아파트 · 신정학마을아파트 · 서부트럭터미널.신정동일하이빌아파트 · 강신중학교 · 신월동남부주유소 · 서울과학수사연구소입구 · 서서울호수공원 · 신월1동주민센터.신월보건지소 · 서부여성발전센터 · 메디힐병원.서울금융고등학교 · 신월5동주민센터.신월중학교 · 신화중학교 · 신월동기점</p>
+<p class="links"><a href="https://map.kakao.com/?q=652%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">653번 <span class="meta">간선</span></p>
+<p class="desc"><b>신월5동주민센터.신월중학교 → 신월중학교입구</b> (19개 정류장) — 신월5동주민센터.신월중학교 · 신화중학교 · 신월6차보람아파트 · 서서울호수공원 · 서울과학수사연구소입구 · 경창빌딩 · 강신중학교 · 서부트럭터미널.신정동일하이빌아파트 · 서부트럭터미널.신정현대아파트 · 신정학마을아파트 · 서부트럭터미널.신정동일하이빌아파트 · 강신중학교 · 신월동남부주유소 · 서울과학수사연구소입구 · 서서울호수공원 · 신월6차보람아파트 · 신화중학교 · 신월5동주민센터.신월중학교 · 신월중학교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=653%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">654번 <span class="meta">간선</span></p>
+<p class="desc"><b>목동역.홍익병원 → 등촌역6번출구.목동깨비시장</b> (15개 정류장) — 목동역.홍익병원 · 목동역7번출구.진명여고 · 남부법원.검찰청교차로 · 갈산초등학교정문 · 갈산초등학교정문 · 남부법원.검찰청교차로 · 진명여고 · 목동역3번출구.홍익병원 · 홍익병원목동관 · 목동사거리 · 영도중.강서고입구.기아양서대리점 · 목동시장.대일고교.배광교회 · 목동2차성원아파트 · 목3동주민센터.현대아이파크.실로암안과 · 등촌역6번출구.목동깨비시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=654%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">661번 <span class="meta">간선</span></p>
+<p class="desc"><b>양원초교.광영여고 → 광영고.신동아파밀리에아파트</b> (8개 정류장) — 양원초교.광영여고 · 신월5동주민센터.신월중학교 · 신화중학교 · 등촌역.강서보건소 · 염창역.서울도시가스 · 신화중학교 · 신월5동주민센터.신월중학교 · 광영고.신동아파밀리에아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=661%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">662번 <span class="meta">간선</span></p>
+<p class="desc"><b>신월중학교입구 → 신월중학교입구</b> (41개 정류장) — 신월중학교입구 · 서울금융고등학교 · 신월3동주민센터.신월3동우체국 · 양서중학교 · 서서울호수공원 · 서울과학수사연구소입구 · 경창빌딩 · 강월초교입구사거리 · 강월초등학교.신월시영아파트 · 신정이펜하우스2단지 · 이펜하우스1단지.어르신요양센터 · 신정이펜하우스3.4단지 · 서남병원.신정이펜하우스5단지 · 푸른마을1단지아파트 · 양천중앙도서관.푸른마을2단지 · 강월초등학교.신월시영아파트 · 강월초교입구사거리 · 강신중학교 · 서부트럭터미널.신정동일하이빌아파트 · 서부트럭터미널.신정현대아파트 · 신정학마을아파트 · 서부트럭터미널.신정현대아파트 · 양천공영차고지 · 대일관광고.푸른마을3단지 · 푸른마을1단지아파트 · 양천중앙도서관.푸른마을2단지 · 신정이펜하우스2단지 · 이펜하우스1단지.어르신요양센터 · 신정이펜하우스3.4단지 · 서남병원.신정이펜하우스5단지 · 푸른마을1단지아파트 · 양천중앙도서관.푸른마을2단지 · 강월초등학교.신월시영아파트 · 금실어린이공원 · 신월시영아파트중문 · 서울과학수사연구소입구 · 서서울호수공원 · 신월1동주민센터.신월보건지소 · 서부여성발전센터 · 메디힐병원.서울금융고등학교 · 신월중학교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=662%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">673번 <span class="meta">간선</span></p>
+<p class="desc"><b>양원초교.광영여고 → 광영고.신동아파밀리에아파트</b> (6개 정류장) — 양원초교.광영여고 · 신월5동주민센터.신월중학교 · 신화중학교 · 신화중학교 · 신월5동주민센터.신월중학교 · 광영고.신동아파밀리에아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=673%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">674번 <span class="meta">간선</span></p>
+<p class="desc"><b>금호어울림.대원칸타빌아파트 → 신월동기점</b> (26개 정류장) — 금호어울림.대원칸타빌아파트 · 목동3.4단지사잇길 · 목동4단지상가.목동종합운동장 · 목동파라곤 · 목동5단지C상가.목동운동장북문 · 파리공원 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 양천YMCA.서울에너지공사 · 목동한신청구아파트 · 목원초등학교.서울지방식품의약품안전청 · 신목동역2번출구 · 한국전파진흥협회 · 신목동역1번출구 · 목원초등학교.서울지방식품의약품안전청 · 목동한신청구아파트 · 양천YMCA.서울에너지공사 · 월촌중학교.목동1단지 · 목동2단지 · 목동3단지 · 목동4단지상가.목동종합운동장 · 목동파라곤 · 목동5단지C상가.목동운동장북문 · 목동3.4단지사잇길 · 금호어울림.대원칸타빌아파트 · 신월동기점</p>
+<p class="links"><a href="https://map.kakao.com/?q=674%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">23부천번 <span class="meta">경기</span></p>
+<p class="desc"><b>신월청소년문화센터 → 신원중학교</b> (12개 정류장) — 신월청소년문화센터 · 신월사거리.국민은행신월동지점 · 가로공원공영주차장.신영시장 · 신화중학교 · 신월5동주민센터.신월중학교 · 광영고.신동아파밀리에아파트 · 양원초교.광영여고 · 신월5동주민센터.신월중학교 · 신화중학교 · 가로공원공영주차장 · 신월사거리 · 신원중학교</p>
+<p class="links"><a href="https://map.kakao.com/?q=23부천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">5012번 <span class="meta">지선</span></p>
+<p class="desc"><b>신정학마을아파트 → 서부트럭터미널.신정현대아파트</b> (36개 정류장) — 신정학마을아파트 · 서부트럭터미널.신정동일하이빌아파트 · 강신중학교 · 신한은행신월동지점 · 신곡시장.금빛새마을금고 · 신월종합사회복지관.동방아파트 · 신정네거리.신정119안전센터 · 신정네거리역 · 서울경서농협 · 우리은행신정동지점 · 신정1동우체국 · 서울남부지방법원.서울남부지방검찰청 · 진명여고 · 목동역5번출구 · 목동7단지 · 오목교역8번출구.대학빌딩 · 오목교역.동신한방병원 · 오목교역.동신한방병원 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역7번출구.진명여고 · 서울남부지방법원.서울남부지방검찰청 · 신정1동우체국 · 우리은행신정동지점 · 서울경서농협 · 신정네거리역 · 신정네거리해누리분수광장 · 동방아파트 · 신곡시장.금빛새마을금고 · 신한은행신월동지점 · 금실어린이공원 · 신월시영아파트중문 · 경창빌딩 · 강신중학교 · 서부트럭터미널.신정동일하이빌아파트 · 서부트럭터미널.신정현대아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=5012%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">5616번 <span class="meta">지선</span></p>
+<p class="desc"><b>오목교역.동신한방병원 → 염창역.서울도시가스</b> (13개 정류장) — 오목교역.동신한방병원 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역3번출구.홍익병원 · 홍익병원목동관 · 목동사거리 · 영도중.강서고입구.기아양서대리점 · 목동시장.대일고교.배광교회 · 목동2차성원아파트 · 목3동주민센터.현대아이파크.실로암안과 · 등촌역6번출구.목동깨비시장 · 등촌역.강서보건소 · 염창역.서울도시가스</p>
+<p class="links"><a href="https://map.kakao.com/?q=5616%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">5630번 <span class="meta">지선</span></p>
+<p class="desc"><b>갈산초등학교정문 → 갈산초등학교정문</b> (17개 정류장) — 갈산초등학교정문 · 남부법원.검찰청교차로 · 진명여고 · 목동역.목동오거리 · 신서고교.영상고교입구 · 신서고등학교.영상고등학교앞 · 신정1동우체국 · 서울남부지방법원.서울남부지방검찰청 · 남부법원.검찰청교차로 · 양천구청.양천보건소 · 양천문화회관.양천일자리센터 · 목동10단지A상가 · 신정7동주민센터.목동12단지 · 양천구민체육센터.양천일자리센터 · 양천구청 · 목동13.14단지사거리 · 갈산초등학교정문</p>
+<p class="links"><a href="https://map.kakao.com/?q=5630%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">5712번 <span class="meta">지선</span></p>
+<p class="desc"><b>목동아파트11단지(1117동) → 계남공원삼거리.계남초교입구</b> (16개 정류장) — 목동아파트11단지(1117동) · 계남공원삼거리.계남초교입구 · 양명초교.신서중 · 신정1동주민센터.신오새마을금고 · 신정네거리역4번출구 · 목동제일여성병원 · 양강중학교 · 등촌역.강서보건소 · 염창역.서울도시가스 · 양강중학교 · 신월2동우체국 · 신정네거리역 · 신정1동주민센터.신오새마을금고 · 남명초교.신정3동주민센터 · 신트리공원앞교차로 · 계남공원삼거리.계남초교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=5712%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">59부천번 <span class="meta">경기</span></p>
+<p class="desc"><b>신월청소년문화센터 → 신원중학교</b> (8개 정류장) — 신월청소년문화센터 · 신월사거리.국민은행신월동지점 · 가로공원공영주차장.신영시장 · 신화중학교 · 신월5동주민센터.신월중학교 · 서울금융고등학교 · 신월사거리 · 신원중학교</p>
+<p class="links"><a href="https://map.kakao.com/?q=59부천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6003번 <span class="meta">공항</span></p>
+<p class="desc"><b>목동역 → 강서구의회</b> (7개 정류장) — 목동역 · 갈산초등학교 · 갈산초등학교 · 목동역 · 홍익병원목동관 · 대일고등학교 · 강서구의회</p>
+<p class="links"><a href="https://map.kakao.com/?q=6003%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6014번 <span class="meta">공항</span></p>
+<p class="desc"><b>서부트럭터미널 → 서부트럭터미널.신정현대아파트</b> (10개 정류장) — 서부트럭터미널 · 강신중학교 · 국립과학수사연구소 · 서서울호수공원 · 화곡입구 · 화곡입구 · 서서울호수공원 · 서울과학수사연구소입구 · 강신중학교 · 서부트럭터미널.신정현대아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=6014%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6018번 <span class="meta">공항</span></p>
+<p class="desc"><b>신정교입구 → 신정교입구</b> (18개 정류장) — 신정교입구 · 오목교역 · 목동운동장남문.아이스링크 · 목동5단지C상가.목동운동장북문 · 파리공원 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 신목동역.서울지방식품의약품안전청 · 등촌역.강서보건소 · 염창역.골든서울호텔 · 신목동역.서울지방식품의약품안전청 · 월촌중학교.목동1단지 · 목동2단지 · 목동3단지 · 목동4단지상가.목동종합운동장 · 목동현대백화점 · 오목교역 · 신정교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=6018%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">60김포번 <span class="meta">경기</span></p>
+<p class="desc"><b>등촌역.강서보건소 → 염창역.서울도시가스</b> (2개 정류장) — 등촌역.강서보건소 · 염창역.서울도시가스</p>
+<p class="links"><a href="https://map.kakao.com/?q=60김포%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6211번 <span class="meta">지선</span></p>
+<p class="desc"><b>신월동우성상가 → 신월동우성상가</b> (24개 정류장) — 신월동우성상가 · 신월문화체육센터 · 한빛종합사회복지관 · 강서초등학교.신월4동주민센터 · 신월2동주민센터입구 · 양강중학교 · 신정역(은행정).신정4동주민센터 · 신서고등학교.영상고등학교입구 · 목동역8번출구.목동오거리 · 목동7단지 · 오목교역8번출구.대학빌딩 · 오목교역.동신한방병원 · 오목교역.동신한방병원 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역.목동오거리 · 신서고교.영상고교입구 · 신정역(은행정).신정4동주민센터 · 양강중학교 · 신월2동주민센터입구.경창전통시장 · 강서초등학교.신월4동주민센터 · 한빛종합사회복지관 · 신월문화체육센터 · 신월동우성상가</p>
+<p class="links"><a href="https://map.kakao.com/?q=6211%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6411번 <span class="meta">지선</span></p>
+<p class="desc"><b>정랑고개.양천벤처타운 → 정랑고개.양천벤처타운</b> (16개 정류장) — 정랑고개.양천벤처타운 · 신트리아파트 · 신트리공원앞교차로 · 계남공원삼거리.계남초교입구 · 봉영여중.목동고입구 · 세양청마루2차아파트 · 은정초등학교 · 갈산초등학교후문 · 갈산초등학교후문 · 은정초등학교 · 양천아파트 · 봉영여중.목동고입구 · 목동아파트11단지(1117동) · 계남공원삼거리.계남초교입구 · 신트리아파트 · 정랑고개.양천벤처타운</p>
+<p class="links"><a href="https://map.kakao.com/?q=6411%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6511번 <span class="meta">지선</span></p>
+<p class="desc"><b>정랑고개.양천벤처타운 → 정랑고개.양천벤처타운</b> (8개 정류장) — 정랑고개.양천벤처타운 · 신트리아파트 · 신트리공원앞교차로 · 계남공원삼거리.계남초교입구 · 목동아파트11단지(1117동) · 계남공원삼거리.계남초교입구 · 신트리아파트 · 정랑고개.양천벤처타운</p>
+<p class="links"><a href="https://map.kakao.com/?q=6511%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6514번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (26개 정류장) — 양천공영차고지 · 대일관광고.푸른마을3단지 · 푸른마을1단지아파트 · 양천중앙도서관.푸른마을2단지 · 강월초등학교.신월시영아파트 · 강월초교입구사거리 · 신한은행신월동지점 · 신곡시장.금빛새마을금고 · 신월종합사회복지관.동방아파트 · 신정네거리.신정119안전센터 · 목동제일여성병원 · 양강중학교 · 등촌역.강서보건소 · 염창역.서울도시가스 · 양강중학교 · 신월2동우체국 · 신정네거리해누리분수광장 · 동방아파트 · 신곡시장.금빛새마을금고 · 신한은행신월동지점 · 강월초교입구사거리 · 강월초등학교.신월시영아파트 · 양천중앙도서관.푸른마을2단지 · 서남병원.이든채아파트 · 대일관광고.푸른마을3단지 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6514%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6515번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (10개 정류장) — 양천공영차고지 · 신정현대아파트 · 양천고등학교 · 정랑고개.양천벤처타운 · 신트리아파트 · 신트리공원앞교차로 · 계남공원삼거리.계남초교입구 · 신정학마을아파트 · 서부트럭터미널.신정현대아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6515%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6516번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (22개 정류장) — 양천공영차고지 · 신정현대아파트 · 양천고등학교 · 정랑고개.양천벤처타운 · 신트리아파트 · 신트리공원앞교차로 · 계남공원삼거리.계남초교입구 · 봉영여중.목동고입구 · 세양청마루2차아파트 · 은정초등학교 · 갈산초등학교후문 · 갈산초등학교후문 · 은정초등학교 · 양천아파트 · 봉영여중.목동고입구 · 목동아파트11단지(1117동) · 계남공원삼거리.계남초교입구 · 신트리아파트 · 정랑고개.양천벤처타운 · 금옥중.금옥여고.백암고등학교 · 서부트럭터미널.신정현대아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6516%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6613번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (12개 정류장) — 양천공영차고지 · 신정숲속마을아파트.댓골마을입구 · 봉영여중.목동고입구 · 세양청마루2차아파트 · 은정초등학교 · 갈산초등학교후문 · 갈산초등학교후문 · 은정초등학교 · 양천아파트 · 봉영여중.목동고입구 · 신정숲속마을아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6613%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6614번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (53개 정류장) — 양천공영차고지 · 신정이펜하우스2단지 · 이펜하우스1단지.어르신요양센터 · 신정이펜하우스3.4단지 · 서남병원.신정이펜하우스5단지 · 푸른마을1단지아파트 · 양천중앙도서관.푸른마을2단지 · 강월초등학교.신월시영아파트 · 강월초교입구사거리 · 신한은행신월동지점 · 신곡시장.금빛새마을금고 · 신월종합사회복지관.동방아파트 · 신정네거리.신정119안전센터 · 목동제일여성병원 · 신정역(은행정).신정4동주민센터 · 신서고등학교.영상고등학교입구 · 목동역8번출구.목동오거리 · 목동역7번출구.진명여고 · 남부법원.검찰청교차로 · 목동13.14단지사거리 · 양천구청역 · 목동아파트1216동앞 · 양천어르신종합복지관 · 신트리아파트 · 정랑고개.양천벤처타운 · 금옥중.금옥여고.백암고등학교 · 서부트럭터미널.신정현대아파트 · 신정학마을아파트 · 양천고등학교 · 정랑고개.양천벤처타운 · 신트리아파트 · 신트리공원앞교차로 · 양천어르신종합복지관 · 목동아파트1218동앞 · 양천구청역 · 남부법원.검찰청교차로 · 진명여고 · 목동역.목동오거리 · 신서고교.영상고교입구 · 신정역(은행정).신정4동주민센터 · 신월2동우체국 · 신정네거리해누리분수광장 · 동방아파트 · 신곡시장.금빛새마을금고 · 신한은행신월동지점 · 강월초교입구사거리 · 강월초등학교.신월시영아파트 · 신정이펜하우스2단지 · 이펜하우스1단지.어르신요양센터 · 신정이펜하우스3.4단지 · 서남병원.신정이펜하우스5단지 · 대일관광고.푸른마을3단지 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6614%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6615번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (4개 정류장) — 양천공영차고지 · 신정숲속마을아파트.댓골마을입구 · 신정숲속마을아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6615%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6617번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (56개 정류장) — 양천공영차고지 · 대일관광고.푸른마을3단지 · 푸른마을1단지아파트 · 양천중앙도서관.푸른마을2단지 · 강월초등학교.신월시영아파트 · 강월초교입구사거리 · 신한은행신월동지점 · 신곡시장.금빛새마을금고 · 신월종합사회복지관.동방아파트 · 신정네거리.신정119안전센터 · 신정네거리역 · 서울경서농협 · 우리은행신정동지점 · 신정1동우체국 · 서울남부지방법원.서울남부지방검찰청 · 진명여고 · 목동역5번출구 · 목동7단지 · 미래탐구초중학원.종로학원 · 목동8단지.한전 · 양천구청.양천보건소 · 양천문화회관.양천일자리센터 · 목동10단지A상가 · 신정7동주민센터.목동12단지 · 양천구민체육센터.양천일자리센터 · 양천구청 · 목동13.14단지사거리 · 양천구청역 · 목동아파트1216동앞 · 봉영여중.목동고 · 세양청마루2차아파트 · 목동2차우성아파트 · 양천아파트 · 양천아파트103동앞 · 양천구청역 · 양천구청 · 양천공원 · 목동중학교 · 길훈로즈빌아파트 · 목동7단지.종로학원 · 목동역7번출구.진명여고 · 서울남부지방법원.서울남부지방검찰청 · 신정1동우체국 · 우리은행신정동지점 · 서울경서농협 · 신정네거리역 · 신정네거리해누리분수광장 · 동방아파트 · 신곡시장.금빛새마을금고 · 신한은행신월동지점 · 강월초교입구사거리 · 강월초등학교.신월시영아파트 · 양천중앙도서관.푸른마을2단지 · 서남병원.이든채아파트 · 대일관광고.푸른마을3단지 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6617%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6620번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (54개 정류장) — 양천공영차고지 · 신정현대아파트 · 양천고등학교 · 정랑고개.양천벤처타운 · 신트리아파트 · 신트리공원.목동아파트11단지 · 신정7동주민센터.목동12단지 · 양천구민체육센터.양천일자리센터 · 양천구청 · 양천공원 · 목동중학교 · 목동8단지.한전 · 목동8단지.등촌지하차도 · 남부법원.검찰청교차로 · 진명여고 · 목동역3번출구.홍익병원 · 홍익병원목동관 · 금호어울림.대원칸타빌아파트 · 목동3단지후문 · 영도초등학교 · 신목중학교.목동2단지후문 · 월촌초등학교 · 목원초등학교.서울지방식품의약품안전청 · 신목동역2번출구 · 신목동역.서울지방식품의약품안전청 · 월촌중학교.목동1단지 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 월촌중학교.목동1단지 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 양천YMCA.서울에너지공사 · 목동한신청구아파트 · 목원초등학교.서울지방식품의약품안전청 · 신목동역2번출구 · 한국전파진흥협회 · 신목동역1번출구 · 목원초등학교.서울지방식품의약품안전청 · 월촌초등학교.우성아파트 · 신목중학교 · 목동스카이아파트.목동3단지 · 금호어울림.대원칸타빌아파트 · 목동역.홍익병원 · 목동역7번출구.진명여고 · 남부법원.검찰청교차로 · 양천구청.양천보건소 · 양천문화회관.양천일자리센터 · 목동10단지A상가 · 신트리공원 · 신트리아파트 · 정랑고개.양천벤처타운 · 금옥중.금옥여고.백암고등학교 · 서부트럭터미널.신정현대아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6620%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6623번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (37개 정류장) — 양천공영차고지 · 신정현대아파트 · 양천고등학교 · 정랑고개.양천벤처타운 · 신트리아파트 · 신트리공원.목동아파트11단지 · 신정7동주민센터.목동12단지 · 양천구민체육센터.양천일자리센터 · 양천구청 · 양천공원 · 목동중학교 · 목동8단지.한전 · 목동8단지.등촌지하차도 · 남부법원.검찰청교차로 · 진명여고 · 목동역3번출구.홍익병원 · 홍익병원목동관 · 목동사거리 · 영도중.강서고입구.기아양서대리점 · 목동시장.대일고교.배광교회 · 목동2차성원아파트 · 목3동주민센터.현대아이파크.실로암안과 · 등촌역6번출구.목동깨비시장 · 등촌역.강서보건소 · 염창역.서울도시가스 · 목동역.홍익병원 · 목동역7번출구.진명여고 · 남부법원.검찰청교차로 · 양천구청.양천보건소 · 양천문화회관.양천일자리센터 · 목동10단지A상가 · 신트리공원 · 신트리아파트 · 정랑고개.양천벤처타운 · 금옥중.금옥여고.백암고등학교 · 서부트럭터미널.신정현대아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6623%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6624번 <span class="meta">지선</span></p>
+<p class="desc"><b>서울과학수사연구소.고강동종점 → 서울과학수사연구소.고강동종점</b> (70개 정류장) — 서울과학수사연구소.고강동종점 · 신안파크아파트후문 · 중부운수앞 · 신월동우성상가 · 신월문화체육센터 · 한빛종합사회복지관 · 강서초등학교.신월4동주민센터 · 신월2동주민센터입구 · 양강중학교 · 신정네거리역 · 서울경서농협 · 우리은행신정동지점 · 신정1동우체국 · 서울남부지방법원.서울남부지방검찰청 · 남부법원.검찰청교차로 · 양천구청.양천보건소 · 양천문화회관.양천일자리센터 · 목동10단지A상가 · 신정7동주민센터.목동12단지 · 목동12.13단지사잇길 · 양천구청역 · 목동14단지B상가 · 목동아파트1434동앞 · 신목초등학교입구 · 서울출입국외국인청사거리 · 신목동새마을금고 · 오목교역1번출구.대학빌딩 · 목운초등학교.목운중학교 · 목동운동장남문.아이스링크 · 목동5단지C상가.목동운동장북문 · 파리공원 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 월촌중학교.목동1단지 · 목동1.2단지사잇길 · 용왕산 · 신목중학교 · 목동스카이아파트.목동3단지 · 목동3.4단지사잇길 · 목동4단지상가.목동종합운동장 · CBS방송국 · 목운초등학교.목운중학교 · 오목교역7번출구.청학빌딩 · 현대아이파크아파트 · 목동중학교.서울출입국.외국인청 · 신목초등학교입구 · 목동14단지A상가 · 목동아파트1332동앞 · 양천구청역 · 목동12.13단지사잇길 · 양천구민체육센터.양천일자리센터 · 양천구청 · 양천공원 · 목동중학교 · 목동8단지.한전 · 목동8단지.등촌지하차도 · 서울남부지방법원.서울남부지방검찰청 · 신정1동우체국 · 우리은행신정동지점 · 서울경서농협 · 신정네거리역 · 양강중학교 · 신월2동주민센터입구.경창전통시장 · 강서초등학교.신월4동주민센터 · 한빛종합사회복지관 · 신월문화체육센터 · 신월동우성상가 · 중부운수앞 · 신안파크아파트후문 · 서울과학수사연구소.고강동종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=6624%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6625번 <span class="meta">지선</span></p>
+<p class="desc"><b>오목교역.동신한방병원 → 현대아파트정문</b> (52개 정류장) — 오목교역.동신한방병원 · 현대아파트후문 · 현대아파트정문 · 현대아파트109동앞 · 삼성아파트정문 · 목동14단지C상가앞 · 목동14단지관리사무소앞 · 목동아파트1332동앞 · 양천구청 · 양천공원 · 목동중학교 · 목동8단지.한전 · 목동8단지.등촌지하차도 · 남부법원.검찰청교차로 · 진명여고 · 목동역.목동오거리 · 신서고교.영상고교입구 · 신정역(은행정).신정4동주민센터 · 양강중학교 · 신월2동주민센터입구.경창전통시장 · 강서초등학교.신월4동주민센터 · 한빛종합사회복지관 · 서울과학수사연구소입구 · 서서울호수공원 · 신월1동주민센터.신월보건지소 · 서부여성발전센터 · 메디힐병원.서울금융고등학교 · 신월5동주민센터.신월중학교 · 신화중학교 · 가로공원공영주차장 · 국민은행신월동지점 · 신월3동주민센터.신월3동우체국 · 양서중학교 · 서서울호수공원 · 서울과학수사연구소입구 · 신월동남부주유소 · 한빛종합사회복지관 · 강서초등학교.신월4동주민센터 · 신월2동주민센터입구 · 양강중학교 · 신정역(은행정).신정4동주민센터 · 신서고등학교.영상고등학교입구 · 목동역8번출구.목동오거리 · 목동역7번출구.진명여고 · 남부법원.검찰청교차로 · 양천구청.양천보건소 · 양천구청 · 양천공원 · 신목초등학교입구 · 목동14단지A상가 · 목일중학교 · 현대아파트정문</p>
+<p class="links"><a href="https://map.kakao.com/?q=6625%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6627번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (36개 정류장) — 양천공영차고지 · 신정현대6차아파트107동앞 · 서부트럭터미널.신정동일하이빌아파트 · 강신중학교 · 신월동남부주유소 · 서울과학수사연구소입구 · 서서울호수공원 · 신월1동주민센터.신월보건지소 · 서부여성발전센터 · 메디힐병원.서울금융고등학교 · 신월5동주민센터.신월중학교 · 신화중학교 · 한국전파진흥협회 · 신목동역.서울지방식품의약품안전청 · 월촌중학교.목동1단지 · 목동2단지 · 목동3단지 · 목동4단지상가.목동종합운동장 · 목동파라곤 · 목동5단지C상가.목동운동장북문 · 파리공원 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 신목동역.서울지방식품의약품안전청 · 신화중학교 · 신월5동주민센터.신월중학교 · 서울금융고등학교 · 신월3동주민센터.신월3동우체국 · 양서중학교 · 서서울호수공원 · 서울과학수사연구소입구 · 경창빌딩 · 강신중학교 · 서부트럭터미널.신정동일하이빌아파트 · 서부트럭터미널.신정현대아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6627%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6628번 <span class="meta">지선</span></p>
+<p class="desc"><b>신월중학교입구 → 신월중학교입구</b> (16개 정류장) — 신월중학교입구 · 신월사거리.국민은행신월동지점 · 가로공원공영주차장.신영시장 · 목동역.홍익병원 · 목동7단지 · 오목교역8번출구.대학빌딩 · 오목교역.동신한방병원 · 오목교역.동신한방병원 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역3번출구.홍익병원 · 홍익병원목동관 · 가로공원공영주차장 · 국민은행신월동지점 · 메디힐병원.서울금융고등학교 · 신월중학교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=6628%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6629번 <span class="meta">지선</span></p>
+<p class="desc"><b>목동역.홍익병원 → 등촌역6번출구.목동깨비시장</b> (15개 정류장) — 목동역.홍익병원 · 목동7단지 · 오목교역8번출구.대학빌딩 · 오목교역.동신한방병원 · 오목교역.동신한방병원 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역3번출구.홍익병원 · 홍익병원목동관 · 목동사거리 · 영도중.강서고입구.기아양서대리점 · 목동시장.대일고교.배광교회 · 목동2차성원아파트 · 목3동주민센터.현대아이파크.실로암안과 · 등촌역6번출구.목동깨비시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=6629%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6630번 <span class="meta">지선</span></p>
+<p class="desc"><b>목동역.홍익병원 → 홍익병원목동관</b> (9개 정류장) — 목동역.홍익병원 · 목동7단지 · 오목교역8번출구.대학빌딩 · 오목교역.동신한방병원 · 오목교역.동신한방병원 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역3번출구.홍익병원 · 홍익병원목동관</p>
+<p class="links"><a href="https://map.kakao.com/?q=6630%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6632번 <span class="meta">지선</span></p>
+<p class="desc"><b>등촌역.강서보건소 → 염창역.서울도시가스</b> (2개 정류장) — 등촌역.강서보건소 · 염창역.서울도시가스</p>
+<p class="links"><a href="https://map.kakao.com/?q=6632%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6633번 <span class="meta">지선</span></p>
+<p class="desc"><b>목동역.홍익병원 → 등촌역6번출구.목동깨비시장</b> (18개 정류장) — 목동역.홍익병원 · 목동7단지 · 오목교역8번출구.대학빌딩 · 오목교역7번출구.청학빌딩 · 현대아이파크아파트 · 신정교입구 · 신정교입구 · 신목동새마을금고 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역3번출구.홍익병원 · 홍익병원목동관 · 목동사거리 · 영도중.강서고입구.기아양서대리점 · 목동시장.대일고교.배광교회 · 목동2차성원아파트 · 목3동주민센터.현대아이파크.실로암안과 · 등촌역6번출구.목동깨비시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=6633%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6637번 <span class="meta">지선</span></p>
+<p class="desc"><b>경인초교.목동아파트5.6단지사잇길 → 양정고등학교</b> (15개 정류장) — 경인초교.목동아파트5.6단지사잇길 · 목동아파트601동앞.이대병원 · 월촌중학교.목동1단지 · 목동2단지 · 목동3단지 · 목동4단지상가.목동종합운동장 · 목1동주민센터.양천소방서 · 목동7단지동문 · 목운초등학교.목운중학교 · 목동운동장남문.아이스링크 · 목동5단지C상가.목동운동장북문 · 파리공원 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 양정고등학교</p>
+<p class="links"><a href="https://map.kakao.com/?q=6637%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6638번 <span class="meta">지선</span></p>
+<p class="desc"><b>봉영여중.목동고입구 → 봉영여중.목동고입구</b> (20개 정류장) — 봉영여중.목동고입구 · 세양청마루2차아파트 · 은정초등학교 · 갈산초등학교후문 · 갈산초등학교정문 · 남부법원.검찰청교차로 · 진명여고 · 목동역5번출구 · 목동7단지 · 목운초등학교.목운중학교 · 오목교역3번출구 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역7번출구.진명여고 · 남부법원.검찰청교차로 · 갈산초등학교정문 · 갈산초등학교후문 · 은정초등학교 · 양천아파트 · 봉영여중.목동고입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=6638%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6648번 <span class="meta">지선</span></p>
+<p class="desc"><b>가로공원공영주차장 → 가로공원공영주차장.신영시장</b> (30개 정류장) — 가로공원공영주차장 · 국민은행신월동지점 · 신월3동주민센터.신월3동우체국 · 양서중학교 · 신월6차보람아파트 · 양강중학교 · 신정네거리역 · 서울경서농협 · 우리은행신정동지점 · 신정1동우체국 · 서울남부지방법원.서울남부지방검찰청 · 남부법원.검찰청교차로 · 양천구청.양천보건소 · 양천구청 · 양천공원 · 목동중학교 · 목동8단지.한전 · 목동8단지.등촌지하차도 · 서울남부지방법원.서울남부지방검찰청 · 신정1동우체국 · 우리은행신정동지점 · 서울경서농협 · 신정네거리역 · 목동제일여성병원 · 양강중학교 · 신월6차보람아파트 · 신월1동주민센터.신월보건지소 · 서부여성발전센터 · 신월사거리.국민은행신월동지점 · 가로공원공영주차장.신영시장</p>
+<p class="links"><a href="https://map.kakao.com/?q=6648%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6657번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (20개 정류장) — 양천공영차고지 · 신정현대아파트 · 양천고등학교 · 정랑고개.양천벤처타운 · 신트리아파트 · 양명초교.신서중 · 신정1동주민센터.신오새마을금고 · 신정네거리역4번출구 · 목동제일여성병원 · 양강중학교 · 양강중학교 · 신월2동우체국 · 신정네거리역 · 신정1동주민센터.신오새마을금고 · 남명초교.신정3동주민센터 · 신트리아파트 · 정랑고개.양천벤처타운 · 금옥중.금옥여고.백암고등학교 · 서부트럭터미널.신정현대아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6657%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6714번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (31개 정류장) — 양천공영차고지 · 대일관광고.푸른마을3단지 · 푸른마을1단지아파트 · 양천중앙도서관.푸른마을2단지 · 강월초등학교.신월시영아파트 · 강월초교입구사거리 · 신한은행신월동지점 · 신곡시장.금빛새마을금고 · 신월종합사회복지관.동방아파트 · 신정네거리.신정119안전센터 · 목동제일여성병원 · 양강중학교 · 목동사거리 · 영도중.강서고입구.기아양서대리점 · 목동시장.대일고교.배광교회 · 목동2차성원아파트 · 목3동주민센터.현대아이파크.실로암안과 · 등촌역6번출구.목동깨비시장 · 등촌역.강서보건소 · 염창역.서울도시가스 · 양강중학교 · 신정네거리해누리분수광장 · 동방아파트 · 신곡시장.금빛새마을금고 · 신한은행신월동지점 · 강월초교입구사거리 · 강월초등학교.신월시영아파트 · 양천중앙도서관.푸른마을2단지 · 서남병원.이든채아파트 · 대일관광고.푸른마을3단지 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6714%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6715번 <span class="meta">지선</span></p>
+<p class="desc"><b>신월동우성상가 → 신월동우성상가</b> (27개 정류장) — 신월동우성상가 · 신월문화체육센터 · 한빛종합사회복지관 · 강서초등학교.신월4동주민센터 · 신월2동주민센터입구 · 양강중학교 · 신정역(은행정).신정4동주민센터 · 신서고등학교.영상고등학교입구 · 목동역8번출구.목동오거리 · 목동역3번출구.홍익병원 · 홍익병원목동관 · 목동사거리 · 영도중.강서고입구.기아양서대리점 · 목동시장.대일고교.배광교회 · 목동2차성원아파트 · 목3동주민센터.현대아이파크.실로암안과 · 등촌역6번출구.목동깨비시장 · 목동역.홍익병원 · 목동역.목동오거리 · 신서고교.영상고교입구 · 신정역(은행정).신정4동주민센터 · 양강중학교 · 신월2동주민센터입구.경창전통시장 · 강서초등학교.신월4동주민센터 · 한빛종합사회복지관 · 신월문화체육센터 · 신월동우성상가</p>
+<p class="links"><a href="https://map.kakao.com/?q=6715%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6716번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (32개 정류장) — 양천공영차고지 · 신정숲속마을아파트.댓골마을입구 · 신정숲속마을아파트 · 신정현대아파트 · 양천고등학교 · 정랑고개.양천벤처타운 · 신트리아파트 · 양명초교.신서중 · 신정1동주민센터.신오새마을금고 · 신정네거리역4번출구 · 목동제일여성병원 · 양강중학교 · 목동사거리 · 영도중.강서고입구.기아양서대리점 · 목동시장.대일고교.배광교회 · 목동2차성원아파트 · 목3동주민센터.현대아이파크.실로암안과 · 등촌역6번출구.목동깨비시장 · 등촌역.강서보건소 · 염창역.서울도시가스 · 양강중학교 · 신월2동우체국 · 신정네거리역 · 신정1동주민센터.신오새마을금고 · 남명초교.신정3동주민센터 · 신트리아파트 · 정랑고개.양천벤처타운 · 금옥중.금옥여고.백암고등학교 · 서부트럭터미널.신정현대아파트 · 신정숲속마을아파트.댓골마을입구 · 신정숲속마을아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6716%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">70부천번 <span class="meta">경기</span></p>
+<p class="desc"><b>신월청소년문화센터 → 신원중학교</b> (14개 정류장) — 신월청소년문화센터 · 신월3동주민센터.신월3동우체국 · 양서중학교 · 신월6차보람아파트 · 신화중학교 · 신월5동주민센터.신월중학교 · 광영고.신동아파밀리에아파트 · 양원초교.광영여고 · 신월5동주민센터.신월중학교 · 신화중학교 · 신월6차보람아파트 · 신월1동주민센터.신월보건지소 · 신월사거리 · 신원중학교</p>
+<p class="links"><a href="https://map.kakao.com/?q=70부천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">77부천번 <span class="meta">경기</span></p>
+<p class="desc"><b>신월청소년문화센터 → 신원중학교</b> (12개 정류장) — 신월청소년문화센터 · 신월사거리.국민은행신월동지점 · 가로공원공영주차장.신영시장 · 신화중학교 · 신월5동주민센터.신월중학교 · 광영고.신동아파밀리에아파트 · 양원초교.광영여고 · 신월5동주민센터.신월중학교 · 신화중학교 · 가로공원공영주차장 · 신월사거리 · 신원중학교</p>
+<p class="links"><a href="https://map.kakao.com/?q=77부천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">98부천번 <span class="meta">경기</span></p>
+<p class="desc"><b>양천어르신요양센터 → 신정이펜하우스1단지아파트</b> (30개 정류장) — 양천어르신요양센터 · 신정이펜하우스3단지 · 강월초등학교.신월시영아파트 · 강월초교입구사거리 · 신한은행신월동지점 · 신곡시장.금빛새마을금고 · 신월종합사회복지관.동방아파트 · 신정네거리.신정119안전센터 · 목동제일여성병원 · 신정역(은행정).신정4동주민센터 · 신서고등학교.영상고등학교입구 · 목동역8번출구.목동오거리 · 목동역5번출구 · 목동7단지 · 목운초등학교.목운중학교 · 오목교역3번출구 · 오목교역1번출구.대학빌딩 · 목동7단지.종로학원 · 목동역.목동오거리 · 신서고교.영상고교입구 · 신정역(은행정).신정4동주민센터 · 신월2동우체국 · 신정네거리해누리분수광장 · 동방아파트 · 신곡시장.금빛새마을금고 · 신한은행신월동지점 · 강월초교입구사거리 · 강월초등학교.신월시영아파트 · 신정이펜하우스2단지 · 신정이펜하우스1단지아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=98부천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">강서06번 <span class="meta">마을</span></p>
+<p class="desc"><b>거산아파트 → 거산아파트</b> (4개 정류장) — 거산아파트 · 수명산입구 · 강서양천교육지원청 · 거산아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=강서06%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">구로01번 <span class="meta">마을</span></p>
+<p class="desc"><b>학마을2단지아파트 → 학마을2단지아파트</b> (2개 정류장) — 학마을2단지아파트 · 학마을2단지아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=구로01%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">양천01번 <span class="meta">마을</span></p>
+<p class="desc"><b>강서보건소.9호선등촌역 → 강서보건소.9호선등촌역</b> (32개 정류장) — 강서보건소.9호선등촌역 · 목2동주민센터 · 팔복부동산.목동교회 · 목동문화체육센터.건영아파트 · 우신웨스트빌.목동보건지소 · 현대아파트.월드메르디앙아파트 · 성원.극동아파트 · 신목중학교 · 농협.영도초등학교 · 목동스카이아파트.목동3단지 · 목동3.4단지사잇길 · 목동4단지상가.목동종합운동장 · 목동파라곤 · 목동5단지C상가.목동운동장북문 · 파리공원 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 월촌중학교.목동1단지 · 목동2단지 · 목동3단지 · 목동3.4단지사잇길 · 목동3단지후문 · 영도초등학교 · 성원.극동아파트 · 현대아파트.월드메르디앙아파트 · 우신웨스트빌.목동보건지소 · 목동문화체육센터.건영아파트 · 팔복부동산.목동교회 · 목2동주민센터 · 양동중학교 · 롯데캐슬아파트.목3동시장 · 강서보건소.9호선등촌역</p>
+<p class="links"><a href="https://map.kakao.com/?q=양천01%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">양천02번 <span class="meta">마을</span></p>
+<p class="desc"><b>강서보건소.9호선등촌역 → 강서보건소.9호선등촌역</b> (38개 정류장) — 강서보건소.9호선등촌역 · 목2동주민센터 · 팔복부동산.목동교회 · 목동문화체육센터.건영아파트 · 우신웨스트빌.목동보건지소 · 현대아파트.월드메르디앙아파트 · 성원.극동아파트 · 신목중학교.목동2단지후문 · 월촌초등학교 · 목동한신청구아파트 · 한신청구아파트 · 월촌중학교.목동1단지 · 목동2단지 · 목동3단지 · 목동4단지상가.목동종합운동장 · CBS방송국 · 오목교역3번출구 · 오목교역.대학학원 · 목운초등학교.목운중학교 · 목동운동장남문.아이스링크 · 목동5단지C상가.목동운동장북문 · 파리공원 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 양천YMCA.서울에너지공사 · 한신청구아파트정문 · 목동한신청구아파트 · 월촌초등학교.우성아파트 · 용왕산입구 · 성원.극동아파트 · 현대아파트.월드메르디앙아파트 · 우신웨스트빌.목동보건지소 · 목동문화체육센터.건영아파트 · 팔복부동산.목동교회 · 목2동주민센터 · 양동중학교 · 롯데캐슬아파트.목3동시장 · 강서보건소.9호선등촌역</p>
+<p class="links"><a href="https://map.kakao.com/?q=양천02%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">양천03번 <span class="meta">마을</span></p>
+<p class="desc"><b>신정이펜하우스1단지 → 신정이펜하우스1단지.새금성교회</b> (56개 정류장) — 신정이펜하우스1단지 · 이펜하우스1단지.어르신요양센터 · 신정이펜하우스3.4단지 · 서남병원 · 신은초등학교 · 서남병원.이든채아파트 · 푸른마을아파트3단지 · 넓은들공원 · 동일하이빌아파트 · 한성교회.금옥여고.백암고 · 대림.수정아파트 · 벽산.대주아파트 · 목동센트럴2단지 · 목동센트럴1단지 · 신한은행신월동지점 · 신곡시장.금빛새마을금고 · 신월종합사회복지관.동방아파트 · 신정네거리.신정119안전센터 · 신정네거리역 · 신정1동주민센터 · 목동10단지 · 목동프라자 · 신서초교 · 서울남부지법 · 진명여고 · 목동역5번출구 · 목동7단지 · 미래탐구초중학원.종로학원 · 목동8단지.목동성당 · 목동8단지.한전 · 양천구청.양천보건소 · 양천문화회관.양천일자리센터 · 목동9단지B상가 · 목동프라자 · 목동10단지 · 신정1동주민센터 · 신정네거리역4번출구 · 신정네거리해누리분수광장 · 동방아파트 · 신곡시장.금빛새마을금고 · 신곡시장 · 신한은행신월동지점 · 목동센트럴1단지 · 목동센트럴2단지.이마트24 · 벽산.대주아파트 · 대림.수정아파트 · 한성교회.백암고 · 동일하이빌아파트 · 넓은들공원 · 대일관광고.푸른마을3단지 · 푸른마을1단지아파트 · 신은초등학교 · 서남병원 · 이펜하우스3.4단지 · 양천어르신요양센터 · 신정이펜하우스1단지.새금성교회</p>
+<p class="links"><a href="https://map.kakao.com/?q=양천03%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">양천04번 <span class="meta">마을</span></p>
+<p class="desc"><b>목동14단지C상가앞 → 신정교입구</b> (24개 정류장) — 목동14단지C상가앞 · 목동아파트1434동앞 · 신목초등학교입구 · 서울출입국외국인청사거리 · 신목동새마을금고 · 오목교역1번출구.대학빌딩 · 미래탐구초중학원.종로학원 · 목동8단지.목동성당 · 목동8단지.한전 · 양천구청.양천보건소 · 제일은행앞 · 신서초등학교 · 목동프라자 · 목동10단지 · 목동10단지농협 · 양명초등학교 · 목동11단지 · 목동아파트1102동앞 · 양천구청역 · 목동14단지B상가 · 목동아파트1434동앞 · 신목초등학교입구 · 서울출입국외국인청사거리 · 신정교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=양천04%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">200광명번 <span class="meta">경기</span></p>
+<p class="desc"><b>갈산초등학교정문 → 갈산초등학교정문</b> (6개 정류장) — 갈산초등학교정문 · 목동중학교 · 목동7단지.종로학원 · 목동역7번출구.진명여고 · 남부법원.검찰청교차로 · 갈산초등학교정문</p>
+<p class="links"><a href="https://map.kakao.com/?q=200광명%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">388김포번 <span class="meta">경기</span></p>
+<p class="desc"><b>신월중학교입구 → 신월중학교입구</b> (20개 정류장) — 신월중학교입구 · 서울금융고등학교 · 신월3동주민센터.신월3동우체국 · 양서중학교 · 서서울호수공원 · 서울과학수사연구소입구 · 경창빌딩 · 강신중학교 · 서부트럭터미널.신정동일하이빌아파트 · 서부트럭터미널.신정현대아파트 · 신정학마을아파트 · 서부트럭터미널.신정동일하이빌아파트 · 강신중학교 · 신월동남부주유소 · 서울과학수사연구소입구 · 서서울호수공원 · 신월1동주민센터.신월보건지소 · 서부여성발전센터 · 메디힐병원.서울금융고등학교 · 신월중학교입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=388김포%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6640A번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (16개 정류장) — 양천공영차고지 · 신정현대아파트 · 양천고등학교 · 정랑고개.양천벤처타운 · 신트리아파트 · 신트리공원.목동아파트11단지 · 신정7동주민센터.목동12단지 · 양천구민체육센터.양천일자리센터 · 양천구청 · 양천공원 · 서울출입국외국인청사거리 · 신목동새마을금고 · 오목교역6번출구.청학빌딩 · 오목교역.동신한방병원 · 신정숲속마을아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6640A%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6640B번 <span class="meta">지선</span></p>
+<p class="desc"><b>양천공영차고지 → 양천공영차고지</b> (15개 정류장) — 양천공영차고지 · 신정숲속마을아파트.댓골마을입구 · 오목교역7번출구.청학빌딩 · 현대아이파크아파트 · 목동중학교.서울출입국.외국인청 · 목동8단지.한전 · 양천구청.양천보건소 · 양천문화회관.양천일자리센터 · 목동10단지A상가 · 신트리공원 · 신트리아파트 · 정랑고개.양천벤처타운 · 금옥중.금옥여고.백암고등학교 · 서부트럭터미널.신정현대아파트 · 양천공영차고지</p>
+<p class="links"><a href="https://map.kakao.com/?q=6640B%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">700부천번 <span class="meta">경기</span></p>
+<p class="desc"><b>신정숲속마을아파트 → 신정숲속마을아파트.댓골마을입구</b> (35개 정류장) — 신정숲속마을아파트 · 신정현대아파트 · 양천고등학교 · 정랑고개.양천벤처타운 · 신트리아파트 · 신트리공원.목동아파트11단지 · 신정7동주민센터.목동12단지 · 양천구민체육센터.양천일자리센터 · 양천구청 · 양천공원 · 목동중학교 · 길훈로즈빌아파트 · 목운초등학교.목운중학교 · 목동운동장남문.아이스링크 · 목동5단지C상가.목동운동장북문 · 파리공원 · 목동5단지B상가.목5동주민센터 · 이대목동병원.목동6단지앞 · 월촌중학교.목동1단지 · 목동2단지 · 목동3단지 · 목동4단지상가.목동종합운동장 · 목1동주민센터.양천소방서 · 목동7단지동문 · 미래탐구초중학원.종로학원 · 목동8단지.한전 · 양천구청.양천보건소 · 양천문화회관.양천일자리센터 · 목동10단지A상가 · 신트리공원 · 신트리아파트 · 정랑고개.양천벤처타운 · 금옥중.금옥여고.백암고등학교 · 서부트럭터미널.신정현대아파트 · 신정숲속마을아파트.댓골마을입구</p>
+<p class="links"><a href="https://map.kakao.com/?q=700부천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1000인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=1000인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1200인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=1200인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1300인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=1300인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1301인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=1301인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1302인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=1302인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1400인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=1400인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1500인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=1500인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">1601인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=1601인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">59-1부천번 <span class="meta">경기</span></p>
+<p class="desc"><b>양원초교.광영여고 → 광영고.신동아파밀리에아파트</b> (6개 정류장) — 양원초교.광영여고 · 신월5동주민센터.신월중학교 · 신화중학교 · 신화중학교 · 신월5동주민센터.신월중학교 · 광영고.신동아파밀리에아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=59-1부천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">60-1부천번 <span class="meta">경기</span></p>
+<p class="desc"><b>신월청소년문화센터 → 신원중학교</b> (12개 정류장) — 신월청소년문화센터 · 신월사거리.국민은행신월동지점 · 가로공원공영주차장.신영시장 · 신화중학교 · 신월5동주민센터.신월중학교 · 광영고.신동아파밀리에아파트 · 양원초교.광영여고 · 신월5동주민센터.신월중학교 · 신화중학교 · 가로공원공영주차장 · 신월사거리 · 신원중학교</p>
+<p class="links"><a href="https://map.kakao.com/?q=60-1부천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">60-3김포번 <span class="meta">경기</span></p>
+<p class="desc"><b>등촌역.강서보건소 → 염창역.서울도시가스</b> (2개 정류장) — 등촌역.강서보건소 · 염창역.서울도시가스</p>
+<p class="links"><a href="https://map.kakao.com/?q=60-3김포%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">70-2부천번 <span class="meta">경기</span></p>
+<p class="desc"><b>양원초교.광영여고 → 광영고.신동아파밀리에아파트</b> (8개 정류장) — 양원초교.광영여고 · 신월5동주민센터.신월중학교 · 신화중학교 · 등촌역.강서보건소 · 염창역.서울도시가스 · 신화중학교 · 신월5동주민센터.신월중학교 · 광영고.신동아파밀리에아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=70-2부천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">70-3부천번 <span class="meta">경기</span></p>
+<p class="desc"><b>양원초교.광영여고 → 광영고.신동아파밀리에아파트</b> (8개 정류장) — 양원초교.광영여고 · 신월5동주민센터.신월중학교 · 신화중학교 · 등촌역.강서보건소 · 염창역.서울도시가스 · 신화중학교 · 신월5동주민센터.신월중학교 · 광영고.신동아파밀리에아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=70-3부천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">7602고양번 <span class="meta">경기</span></p>
+<p class="desc"><b>등촌역.강서보건소 → 염창역.서울도시가스</b> (2개 정류장) — 등촌역.강서보건소 · 염창역.서울도시가스</p>
+<p class="links"><a href="https://map.kakao.com/?q=7602고양%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">8000김포번 <span class="meta">경기</span></p>
+<p class="desc"><b>등촌역.강서보건소 → 염창역.서울도시가스</b> (2개 정류장) — 등촌역.강서보건소 · 염창역.서울도시가스</p>
+<p class="links"><a href="https://map.kakao.com/?q=8000김포%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">G6002김포번 <span class="meta">경기</span></p>
+<p class="desc"><b>등촌역.강서보건소 → 염창역.서울도시가스</b> (2개 정류장) — 등촌역.강서보건소 · 염창역.서울도시가스</p>
+<p class="links"><a href="https://map.kakao.com/?q=G6002김포%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">M6458인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=M6458인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">M6628인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=M6628인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">M6724인천번 <span class="meta">인천</span></p>
+<p class="desc"><b>신월IC(미정차) → 신월IC(미정차)</b> (2개 정류장) — 신월IC(미정차) · 신월IC(미정차)</p>
+<p class="links"><a href="https://map.kakao.com/?q=M6724인천%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/seoul-yangcheon/">🏠 양천구 생활정보</a></li><li><a href="https://seosan-info.github.io/seoul-yangcheon/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/seoul-yangcheon/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/seoul-yangcheon/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/seoul-yangcheon/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/seoul-yangcheon/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/seoul-yangcheon/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/seoul-yangcheon/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/seoul-yangcheon/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/seoul-yangcheon/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/seoul-yangcheon/guide/dong/">🏘️ 동·읍·면별 3곳</a></li>
+</ul>
+<p class="fine">양천구 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>

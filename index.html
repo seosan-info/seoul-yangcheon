@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>양천구 심야약국·일요일 병원·마트 휴무일·아이 나들이 생활정보 | 양천구생활정보</title>
-<meta name="description" content="양천구 심야약국·야간 약국 13곳, 일·공휴일도 여는 병원 133곳, 대형마트 휴무일, 아이 나들이 294곳을 한 장에. 병의원·약국 931곳, 마트·편의·전통시장 422곳, 운동·체육 620곳, 놀이터·키즈 144곳, 양천구청에서 차로 3시간 안 아이 나들이 294곳, 축제·공연·전시 4건, 12월 할인 59개 브랜드( 293개 지점)를 2026년 12월 14일 기준 공개 자료로 정리했습니다.">
+<meta name="description" content="양천구 심야약국·야간 약국 13곳, 일·공휴일도 여는 병원 133곳, 대형마트 휴무일, 아이 나들이 294곳을 한 장에. 병의원·약국 931곳, 마트·편의·전통시장 422곳, 운동·체육 620곳, 놀이터·키즈 144곳, 양천구청에서 차로 3시간 안 아이 나들이 294곳, 축제·공연·전시 4건, 1월 할인 59개 브랜드( 293개 지점)를 2026년 12월 14일 기준 공개 자료로 정리했습니다.">
 <meta name="keywords" content="양천, 양천구, 목동, 신정동, 신월동, 목1동, 목2동, 목3동, 목4동, 목5동, 신정1동, 신정2동, 신정3동, 신정4동, 신정6동, 신정7동, 신월1동, 신월2동, 신월3동, 신월4동, 신월5동, 신월6동, 신월7동, 서서울호수공원, 파리공원, 안양천, 오목공원, 목동깨비시장, 신영시장, 양천향교, 양천 병원, 야간병원, 소아과, 아이랑 갈만한곳, 마트 휴무일, 축제, 공연, 시내버스 노선, 공항버스 6018">
 <meta name="theme-color" content="#f5f6f2">
 <meta property="og:type" content="website">
@@ -1924,8 +1924,8 @@ const DEAL_AREA = '양천';   /* 여러 지점 브랜드의 지도 전체 검색
 const ALL = PLACES.concat(KIDS, PARKS);
 /* 이번 달 — 월 칩·그룹은 이번 달 이후만 세운다(지난 45개월 칩이 늘어서지 않게) */
 const CUR_YM = (() => {
-  const d = new Date();
-  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+  const n = new Date(Date.now() + 9 * 3600e3);
+  return n.getUTCFullYear() + '-' + String(n.getUTCMonth() + 1).padStart(2, '0');
 })();
 const MONTHS = (() => {
   const set = new Set((DATA.meta.months || []).filter(m => /^\d{4}-\d{2}$/.test(m) && m >= CUR_YM));
